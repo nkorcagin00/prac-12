@@ -1,15 +1,16 @@
 body {
   font-family: Arial, sans-serif;
-  color: #808080;
-  font-size: 16px;
+  color: #0F766E;
+  font-size: 20px;
 }
 
 h1 {
-  color: #ecff82;
+  color: #1E3A5F;
 }
 
 button {
   padding: 10px 18px;
-  font-size: 18px;
+  font-size: 13px;
   cursor: pointer;
 }
+
